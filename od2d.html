@@ -1,1 +1,295 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OD2D — Demo Website</title><style>body{margin:0;font-family:Georgia,serif;background:#f3f7f5;color:#20302a;text-align:center}header{padding:55px 20px;background:linear-gradient(135deg,#174a3a,#2f7d62);color:#fff}h1{font-size:46px;margin:0}p{font-family:Arial,sans-serif;line-height:1.7}.hero{width:100%;max-height:450px;object-fit:cover;display:block}.grid{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:38px 20px}.card{background:#fff;border-radius:16px;padding:24px;width:205px;box-shadow:0 8px 24px #0002}.btn{display:inline-block;background:#25d366;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}footer{padding:26px;font-family:Arial,sans-serif;color:#777}</style></head><body><header><h1>OD2D</h1><p>Welcome — Fresh Coffee &amp; Great Taste</p><a class="btn" href="https://wa.me/923079132172">Order on WhatsApp</a></header><img class="hero" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=80" alt="OD2D cafe"><section class="grid"><div class="card"><h2>Our Menu</h2><p>Coffee, food and daily specials.</p></div><div class="card"><h2>WhatsApp Orders</h2><p>Order quickly and easily on WhatsApp.</p></div><div class="card"><h2>Visit Us</h2><p>Relax and enjoy with friends and family.</p></div></section><a class="btn" href="https://wa.me/923079132172">Chat with OD2D</a><footer>Demo website by Zaneera Shah — Website Designer</footer></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OD2D Café Abbottabad — One Dollar 2 Dollar | Eat Everything in $1 & $2</title>
+<meta name="description" content="OD2D Café Abbottabad, Pakistan's first Dollar café. Burgers, Alfredo pasta, steaks, desi platters, Chinese, momos. Awan Shopping Plaza Phase 2 opposite Daewoo Terminal. Order 0307 9132172.">
+<link rel="preconnect" href="https://images.unsplash.com"><style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#120b04;color:#fff7ea;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit}
+.demo{background:#000;color:#ffb300;text-align:center;padding:8px 12px;font-size:12.5px;border-bottom:1px solid #ffb30055}
+header{position:sticky;top:0;z-index:80;background:rgba(14,8,2,.96);backdrop-filter:blur(12px);padding:9px 4vw;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:3px solid #ff7a00}
+.logo{display:flex;align-items:center;gap:12px;cursor:pointer}
+.logo-svg{width:72px;height:72px;flex:none;animation:pulse 2.8s ease-in-out infinite;filter:drop-shadow(0 6px 16px #ff7a0066)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.logo-text{line-height:1}.logo-text b{font-size:clamp(22px,3vw,32px);letter-spacing:1px;color:#fff}.logo-text b i{color:#ff7a00;font-style:normal}
+.logo-text span{display:block;font-size:9.5px;letter-spacing:2.6px;color:#ffb300;text-transform:uppercase;margin-top:4px;font-weight:800}
+nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+nav button{background:none;border:0;color:#ffe9c9;font-weight:800;font-size:14.5px;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}
+nav button:hover,nav button.on{background:#ff7a00;color:#fff}
+.btn{display:inline-block;background:linear-gradient(135deg,#ffb300,#ff6a00);color:#fff!important;padding:14px 28px;border-radius:999px;font-weight:900;box-shadow:0 12px 28px #ff7a0055;min-height:48px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-3px) scale(1.02)}.btn.ghost{background:transparent;border:2px solid #ffb300;color:#fff!important;box-shadow:none}
+.page{display:none;animation:pageIn .55s ease}.page.on{display:block}@keyframes pageIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero{position:relative;min-height:92svh;display:flex;align-items:center;overflow:hidden}
+.slides{position:absolute;inset:0}.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:slide 24s infinite}
+.slides img:nth-child(2){animation-delay:6s}.slides img:nth-child(3){animation-delay:12s}.slides img:nth-child(4){animation-delay:18s}
+@keyframes slide{0%{opacity:0;transform:scale(1.14)}6%{opacity:1}25%{opacity:1}31%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.5) 60%,rgba(0,0,0,.12))}
+.hero-in{position:relative;z-index:2;padding:64px 6vw;max-width:840px}
+.eyebrow{color:#ffb300;letter-spacing:4px;font-weight:900;font-size:12.5px;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,86px);line-height:1.02;margin:14px 0}h1 em{color:#ff8a00}
+.lead{font-size:clamp(16px,2.4vw,20px);color:#ffe9c9;max-width:640px;line-height:1.65}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.badges span{background:#ffffff1c;border:1px solid #ffb30088;padding:8px 15px;border-radius:999px;font-weight:700;font-size:13px}
+.coin{position:absolute;z-index:2;width:78px;height:78px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe082,#ffb300 60%,#e65100);color:#5d2e00;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:25px;box-shadow:0 14px 30px #0009;animation:float 4s ease-in-out infinite}
+.coin.c1{right:11%;top:16%}.coin.c2{right:21%;top:54%;width:58px;height:58px;font-size:18px;animation-delay:1.2s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-24px) rotate(8deg)}}
+.ticker{background:linear-gradient(90deg,#ff7a00,#ffb300);color:#1a0d02;overflow:hidden;white-space:nowrap;font-weight:900;padding:11px 0}
+.ticker div{display:inline-block;animation:tick 28s linear infinite}@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:72px 6vw}.sec-head{text-align:center;max-width:780px;margin:0 auto 40px}
+h2{font-family:Georgia,serif;font-size:clamp(32px,5vw,54px)}h2 em{color:#ff8a00}.sec-head p{color:#e8d5b5;margin-top:12px;line-height:1.65}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:#1a1005;padding:44px 6vw}
+.stat{text-align:center}.stat b{font-family:Georgia,serif;font-size:clamp(28px,4.5vw,46px);color:#ffb300;display:block}.stat span{color:#e8d5b5;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:22px}
+.card{background:#1e1307;border:1px solid #ffb30033;border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px #000a;border-color:#ff7a00}
+.card .ph{overflow:hidden}.card img{height:215px;width:100%;object-fit:cover;transition:.55s}.card:hover img{transform:scale(1.1) rotate(.5deg)}
+.card-in{padding:20px}.card h3{font-family:Georgia,serif;font-size:22px;margin-bottom:8px}.card p{color:#e8d5b5;line-height:1.55;font-size:14.5px}
+.tag{display:inline-block;background:#ff7a0022;color:#ffb300;border:1px solid #ff7a0066;font-size:11px;font-weight:900;letter-spacing:1.5px;padding:4px 10px;border-radius:999px;text-transform:uppercase;margin-bottom:10px}
+.add{margin-top:16px;width:100%;background:linear-gradient(135deg,#ffb300,#ff7a00);color:#fff;border:0;padding:13px;border-radius:12px;font-weight:900;cursor:pointer;min-height:48px}.add:hover{filter:brightness(1.12)}
+.price{font-family:Georgia,serif;font-size:30px;color:#ffb300;margin-top:12px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:20px}
+.filters button{background:#2a1a08;color:#ffe9c9;border:1px solid #ffb30066;padding:11px 20px;border-radius:999px;font-weight:800;cursor:pointer;min-height:44px}
+.filters button.on,.filters button:hover{background:#ff7a00;color:#fff}
+.search{display:block;margin:0 auto 32px;width:min(520px,92%);padding:15px 20px;border-radius:999px;border:2px solid #ffb30066;background:#1e1307;color:#fff;font-size:16px;outline:none}
+.search:focus{border-color:#ff7a00}
+.banner{position:relative;padding:90px 6vw;text-align:center;overflow:hidden}.banner img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 16s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+.banner:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.72)}.banner>*{position:relative;z-index:2}
+.deal{display:grid;grid-template-columns:1.1fr .9fr;border-radius:24px;overflow:hidden;border:2px solid #ff7a00;background:#1e1307;margin-top:36px}
+.deal img{height:100%;min-height:340px;width:100%;object-fit:cover;animation:zoom 14s ease-in-out infinite alternate}
+.deal-in{padding:42px}.deal-in ul{margin:16px 0 22px 20px;color:#ffe9c9;line-height:1.95}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.split img{border-radius:22px;height:480px;width:100%;object-fit:cover;box-shadow:0 24px 50px #000a}
+.split p{color:#e8d5b5;line-height:1.75;margin:14px 0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.gal figure{border-radius:18px;overflow:hidden;position:relative;cursor:pointer}.gal img{height:270px;width:100%;object-fit:cover;transition:.5s}
+.gal figure:hover img{transform:scale(1.12)}.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));font-weight:900}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}.ig-grid blockquote{margin:0 auto!important}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.vcard{background:#1e1307;border:1px solid #ffb30033;border-radius:18px;padding:26px}.vcard h3{color:#ffb300;margin-bottom:10px}.vcard p{color:#ffe9c9;line-height:1.75}
+form.book{background:#1e1307;border:1px solid #ffb30044;border-radius:22px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.book label{font-weight:800;font-size:13.5px;color:#ffb300}form.book input,form.book select,form.book textarea{width:100%;margin-top:7px;padding:14px;border-radius:12px;border:1px solid #ffb30055;background:#120b04;color:#fff;font-size:16px}
+form.book .full{grid-column:1/-1}
+footer{background:#000;padding:46px 6vw;text-align:center;color:#c9b18c;line-height:1.85}footer a{color:#ffb300;font-weight:700}
+.wa{position:fixed;right:18px;bottom:18px;z-index:90;background:#25d366;color:#fff;padding:15px 22px;border-radius:999px;font-weight:900;box-shadow:0 14px 34px #000a;animation:pulse 2.4s infinite}
+.cartbar{position:fixed;left:18px;bottom:18px;z-index:90;background:#ffb300;color:#1a0d02;padding:15px 20px;border-radius:999px;font-weight:900;box-shadow:0 14px 34px #000a;border:0;cursor:pointer;display:none}
+.drawer{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);display:none;align-items:flex-end;justify-content:center}
+.drawer.on{display:flex}.drawer-in{background:#1e1307;width:min(560px,96%);max-height:86svh;overflow:auto;border-radius:24px 24px 0 0;padding:28px;border:2px solid #ff7a00;animation:up .35s ease}
+@keyframes up{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.citem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #ffb3002c}
+.qty button{width:38px;height:38px;border-radius:50%;border:0;background:#ff7a00;color:#fff;font-weight:900;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(30px);z-index:110;background:#ffb300;color:#1a0d02;font-weight:900;padding:14px 24px;border-radius:999px;opacity:0;transition:.35s;pointer-events:none;max-width:92%;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.reveal{opacity:0;transform:translateY(34px);transition:.8s}.reveal.in{opacity:1;transform:none}
+.light{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;padding:20px}.light.on{display:flex}
+.light img{max-height:88svh;border-radius:18px}.light button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#ff7a00;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:860px){nav{order:3;width:100%}header{flex-wrap:wrap}.stats{grid-template-columns:repeat(2,1fr)}.deal,.split{grid-template-columns:1fr}.coin{display:none}section{padding:54px 5vw}form.book{grid-template-columns:1fr}.logo-svg{width:56px;height:56px}.split img{height:320px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style></head><body>
+<div class="demo">Demo website prepared for OD2D Café — final website can include your own logo file, full menu prices &amp; offers</div>
+<header>
+<a class="logo" onclick="go('home')" aria-label="OD2D Café home">
+<svg class="logo-svg" viewBox="0 0 120 120" role="img" aria-label="OD2D One Dollar 2 Dollar logo"><circle cx="60" cy="60" r="57" fill="#fff"/><circle cx="60" cy="60" r="57" fill="none" stroke="#ff7a00" stroke-width="5"/><circle cx="60" cy="60" r="48" fill="#111"/><text x="60" y="52" text-anchor="middle" font-family="Arial Black,Arial" font-size="27" font-weight="900" fill="#ff7a00">OD2D</text><text x="60" y="68" text-anchor="middle" font-family="Arial" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#fff">ONE DOLLAR</text><text x="60" y="81" text-anchor="middle" font-family="Arial" font-size="9.5" font-weight="800" letter-spacing="2" fill="#ffb300">2 DOLLAR</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="10" font-weight="900" fill="#ff7a00">$1 &amp; $2</text></svg>
+<span class="logo-text"><b>OD<i>2</i>D Café</b><span>Eat Everything in $1 &amp; $2</span></span></a>
+<nav id="nav">
+<button data-p="home" class="on" onclick="go('home')">Home</button>
+<button data-p="menu" onclick="go('menu')">Menu</button>
+<button data-p="deals" onclick="go('deals')">Platters &amp; Deals</button>
+<button data-p="gallery" onclick="go('gallery')">Gallery</button>
+<button data-p="visit" onclick="go('visit')">Visit / Order</button>
+</nav>
+<a class="btn" href="https://wa.me/923079132172?text=Assalamualaikum%20OD2D%20Caf%C3%A9!%20I%20want%20to%20order." target="_blank" rel="noopener">Order Now</a>
+</header>
+
+<!-- PAGE 1 HOME -->
+<main class="page on" id="page-home">
+<div class="hero"><div class="slides">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1600&q=80" alt="OD2D burger">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1600&q=80" alt="Alfredo pasta">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1600&q=80" alt="Biryani platter">
+<img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80" alt="Café interior">
+</div><div class="coin c1">$1</div><div class="coin c2">$2</div>
+<div class="hero-in"><p class="eyebrow">Abbottabad · Awan Plaza Phase 2</p>
+<h1>Pakistan's First <em>Dollar Café</em></h1>
+<p class="lead">Eat everything in $1 &amp; $2 — juicy burgers, creamy Alfredo pasta, sizzling steaks, desi karahi, Chinese &amp; feast platters. Big taste, small budget. Good food, better mood.</p>
+<div class="badges"><span>🍔 Burgers &amp; Pasta</span><span>🥩 Steaks</span><span>🍛 Desi Corner</span><span>🛵 Delivery Available</span><span>🕛 12 PM – 12 AM</span></div>
+<button class="btn" onclick="go('menu')">Explore Menu</button> <button class="btn ghost" onclick="go('deals')">Today's Deals</button>
+</div></div>
+<div class="ticker"><div>NASHVILLE BURGER ✦ ALFREDO PASTA ✦ SULTAN PLATTER PKR 4,999 ✦ SHAHI PLATTER PKR 5,999 ✦ ANY TWO DISHES RS. 999 (3–7 PM) ✦ MOMOS ✦ CHOW MEIN ✦ KASHMIRI CHAI ✦&nbsp;NASHVILLE BURGER ✦ ALFREDO PASTA ✦ SULTAN PLATTER PKR 4,999 ✦ SHAHI PLATTER PKR 5,999 ✦ ANY TWO DISHES RS. 999 (3–7 PM) ✦ MOMOS ✦ CHOW MEIN ✦ KASHMIRI CHAI ✦&nbsp;</div></div>
+<div class="stats">
+<div class="stat reveal"><b data-n="4544">0</b><span>Instagram Followers</span></div>
+<div class="stat reveal"><b>$1–$2</b><span>Eat in Your Budget</span></div>
+<div class="stat reveal"><b>12 AM</b><span>Open Till Midnight</span></div>
+<div class="stat reveal"><b>#1</b><span>First Dollar Café</span></div></div>
+<section><div class="sec-head reveal"><p class="eyebrow">Customer Favourites</p><h2>Most Loved at <em>OD2D</em></h2><p>Real dishes from the OD2D menu. Add to order and send on WhatsApp in one tap.</p></div>
+<div class="grid" id="favGrid"></div>
+<p style="text-align:center;margin-top:34px"><button class="btn" onclick="go('menu')">See Full Menu →</button></p></section>
+<section style="background:#1a1005"><div class="split">
+<img class="reveal" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1200&q=80" alt="Friends dining at café">
+<div class="reveal"><p class="eyebrow">Our Story</p><h2>Good Food, <em>Better Mood</em></h2>
+<p>OD2D — One Dollar 2 Dollar — is Pakistan's first Dollar café, right here in Abbottabad. Our promise is simple: restaurant taste that fits every student's, family's and food lover's budget.</p>
+<p>From the Nashville Burger and creamy Alfredo to desi karahi, momos, chow mein and grand feast platters — fresh ingredients, generous portions, and prices that make you smile.</p>
+<button class="btn" onclick="go('visit')">Visit Us</button> <a class="btn ghost" href="https://www.instagram.com/od2dcafe.atd" target="_blank" rel="noopener">@od2dcafe.atd</a>
+</div></div></section>
+</main>
+
+<!-- PAGE 2 MENU -->
+<main class="page" id="page-menu">
+<div class="banner"><img class="bg" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80" alt="">
+<p class="eyebrow">OD2D Menu</p><h1 style="font-size:clamp(38px,7vw,68px)">Taste the <em>Favourites</em></h1>
+<p class="lead" style="margin:0 auto">Search your dish, filter by category, add to order — checkout on WhatsApp.</p></div>
+<section>
+<input class="search" id="search" type="search" placeholder="🔍 Search burger, pasta, biryani, momos…" aria-label="Search menu">
+<div class="filters" id="filters">
+<button class="on" data-f="all">All</button><button data-f="fast">Burgers &amp; Fast Food</button><button data-f="pasta">Pasta &amp; Steak</button><button data-f="desi">Desi &amp; Rice</button><button data-f="chinese">Chinese &amp; Thai</button><button data-f="drinks">Chai &amp; Drinks</button>
+</div>
+<div class="grid" id="menuGrid"></div>
+<p id="noResult" style="text-align:center;color:#e8d5b5;display:none;padding:30px">No dish found — try “burger” or call 0307 9132172.</p>
+</section></main>
+
+<!-- PAGE 3 DEALS -->
+<main class="page" id="page-deals">
+<div class="banner"><img class="bg" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=80" alt="">
+<p class="eyebrow">Signature Feast Platters</p><h1 style="font-size:clamp(38px,7vw,68px)">Platters &amp; <em>Deals</em></h1>
+<p class="lead" style="margin:0 auto">Family feasts and budget deals — OD2D style.</p></div>
+<section><div class="grid" id="platterGrid"></div>
+<div class="deal reveal"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&q=80" alt="OD2D deal">
+<div class="deal-in"><p class="eyebrow">Limited Time Deal</p><h2>Any Two Dishes <em>Rs. 999</em></h2>
+<ul><li>3 PM – 7 PM: any two dishes only Rs. 999</li><li>After 7 PM: same deal Rs. 1,299</li><li>Burgers, Alfredo pasta, club sandwich, fried rice, chilli dry or chowmein</li><li>Delivery available — 0307 9132172</li></ul>
+<button class="btn" onclick="addItem('Any Two Dishes Deal (Rs. 999 / 1,299)')">Add Deal to Order</button></div></div>
+<div class="deal reveal"><div class="deal-in"><p class="eyebrow">Student Budget</p><h2>Eat in <em>$1 &amp; $2</em></h2>
+<ul><li>Pakistan's first Dollar café concept</li><li>Perfect for students &amp; families in Abbottabad</li><li>Lunch, dinner, takeout &amp; delivery till midnight</li></ul>
+<button class="btn" onclick="go('menu')">Order From Menu</button></div>
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80" alt="Sharing food"></div>
+</section></main>
+
+<!-- PAGE 4 GALLERY -->
+<main class="page" id="page-gallery">
+<div class="banner"><img class="bg" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="">
+<p class="eyebrow">Gallery</p><h1 style="font-size:clamp(38px,7vw,68px)">Real Food, <em>Real Videos</em></h1>
+<p class="lead" style="margin:0 auto">OD2D's own Instagram reels below, plus our food gallery. Tap any photo to zoom.</p></div>
+<section><div class="gal" id="galGrid"></div></section>
+<section style="background:#1a1005"><div class="sec-head reveal"><p class="eyebrow">From Our Instagram</p><h2>@od2dcafe.atd <em>Reels</em></h2>
+<p>Nashville Burger, Signature Feast Platters &amp; the full 2026 menu — straight from OD2D's Instagram.</p></div>
+<div class="ig-grid">
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DWdeyM5DS7D/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhFcNtGxywc/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWRYlLXDGJD/" data-instgrm-version="14"></blockquote>
+</div>
+<p style="text-align:center;margin-top:30px"><a class="btn" href="https://www.instagram.com/od2dcafe.atd" target="_blank" rel="noopener">Follow @od2dcafe.atd</a></p>
+</section></main>
+
+<!-- PAGE 5 VISIT -->
+<main class="page" id="page-visit">
+<div class="banner"><img class="bg" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80" alt="">
+<p class="eyebrow">Visit / Order</p><h1 style="font-size:clamp(38px,7vw,68px)">Find <em>OD2D Café</em></h1>
+<p class="lead" style="margin:0 auto">Dine in, takeaway or delivery — we're open till midnight.</p></div>
+<section><div class="visit">
+<div class="vcard reveal"><h3>📍 Location</h3><p>Awan Shopping Plaza Phase 2, opposite Daewoo Terminal, Mandian, Abbottabad</p>
+<p style="margin-top:14px"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=OD2D+Cafe+Awan+Plaza+Phase+2+Abbottabad" target="_blank" rel="noopener">Get Directions</a></p></div>
+<div class="vcard reveal"><h3>🕛 Hours</h3><p>Monday – Sunday: 12 PM – 12 AM<br>Friday: 2 PM – 12 AM<br>Lunch · Dinner · Takeout · Delivery</p></div>
+<div class="vcard reveal"><h3>📞 Order / Book</h3><p>Call &amp; WhatsApp: <b>0307 9132172</b><br>Instagram: @od2dcafe.atd</p>
+<p style="margin-top:14px"><a class="btn" href="https://wa.me/923079132172?text=Assalamualaikum%20OD2D%20Caf%C3%A9!%20I%20want%20to%20order." target="_blank" rel="noopener">WhatsApp Order</a></p></div>
+</div>
+<div style="height:44px"></div>
+<div class="sec-head reveal"><p class="eyebrow">Reserve / Order Form</p><h2>Book a Table or <em>Order Ahead</em></h2><p>Fill this form — it opens WhatsApp with your details ready to send.</p></div>
+<form class="book reveal" id="bookForm">
+<label>Your Name<input required name="name" placeholder="e.g. Ahmed" autocomplete="name"></label>
+<label>Phone / WhatsApp<input required name="phone" placeholder="03xx xxxxxxx" autocomplete="tel"></label>
+<label>Type<select name="type"><option>Table Booking</option><option>Delivery Order</option><option>Takeaway</option><option>Birthday / Family Event</option></select></label>
+<label>Guests / Persons<input name="guests" type="number" min="1" max="100" value="2"></label>
+<label>Date<input name="date" type="date"></label>
+<label>Time<input name="time" type="time"></label>
+<label class="full">Your Order / Message<textarea name="msg" rows="3" placeholder="e.g. Sultan Platter + 2 Nashville Burgers"></textarea></label>
+<button class="btn full" type="submit">Send on WhatsApp →</button>
+</form>
+<div style="height:36px"></div>
+<iframe title="OD2D Café map Abbottabad" src="https://www.google.com/maps?q=OD2D%20Cafe%20Awan%20Plaza%20Phase%202%20Abbottabad&output=embed" style="width:100%;height:380px;border:0;border-radius:22px" loading="lazy"></iframe>
+</section></main>
+
+<footer>
+<svg width="84" height="84" viewBox="0 0 120 120" aria-label="OD2D logo"><circle cx="60" cy="60" r="57" fill="#fff"/><circle cx="60" cy="60" r="57" fill="none" stroke="#ff7a00" stroke-width="5"/><circle cx="60" cy="60" r="48" fill="#111"/><text x="60" y="52" text-anchor="middle" font-family="Arial Black,Arial" font-size="27" font-weight="900" fill="#ff7a00">OD2D</text><text x="60" y="68" text-anchor="middle" font-family="Arial" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#fff">ONE DOLLAR</text><text x="60" y="81" text-anchor="middle" font-family="Arial" font-size="9.5" font-weight="800" letter-spacing="2" fill="#ffb300">2 DOLLAR</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="10" font-weight="900" fill="#ff7a00">$1 &amp; $2</text></svg>
+<p><b style="color:#ffb300;font-family:Georgia,serif;font-size:24px">OD2D Café</b> — One Dollar 2 Dollar · Eat Everything in $1 &amp; $2<br>
+Awan Shopping Plaza Phase 2, opposite Daewoo Terminal, Abbottabad · 0307 9132172 · @od2dcafe.atd</p>
+<p><button onclick="go('home')" style="background:none;border:0;color:#ffb300;font-weight:800;cursor:pointer">Home</button> ·
+<button onclick="go('menu')" style="background:none;border:0;color:#ffb300;font-weight:800;cursor:pointer">Menu</button> ·
+<button onclick="go('deals')" style="background:none;border:0;color:#ffb300;font-weight:800;cursor:pointer">Deals</button> ·
+<button onclick="go('gallery')" style="background:none;border:0;color:#ffb300;font-weight:800;cursor:pointer">Gallery</button> ·
+<button onclick="go('visit')" style="background:none;border:0;color:#ffb300;font-weight:800;cursor:pointer">Visit</button></p>
+<p style="margin-top:12px;font-size:13px">Demo website designed by <a href="https://zaneera.netlify.app/" target="_blank" rel="noopener">Zaneera Shah</a> — final website will use OD2D's own logo file &amp; photos. Instagram videos are OD2D's real posts.</p>
+</footer>
+
+<button class="cartbar" id="cartBar" onclick="openCart()">🛒 View Order</button>
+<a class="wa" href="https://wa.me/923079132172?text=Assalamualaikum%20OD2D%20Caf%C3%A9!%20I%20want%20to%20order." target="_blank" rel="noopener">💬 WhatsApp Order</a>
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeCart()"><div class="drawer-in">
+<h2 style="font-size:30px">Your <em>Order</em></h2><div id="cartItems" style="margin:16px 0"></div>
+<button class="btn" style="width:100%" onclick="sendOrder()">Send Order on WhatsApp →</button>
+<button class="btn ghost" style="width:100%;margin-top:10px" onclick="closeCart()">Continue Browsing</button>
+</div></div>
+<div class="toast" id="toast"></div>
+<div class="light" id="light" onclick="this.classList.remove('on')"><button aria-label="Close">✕</button><img id="lightImg" alt="Food photo enlarged"></div>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+<script>
+const MENU=[
+["Nashville Burger","fast","New Menu 2k26 star — full loaded, juicy, simply addictive.","photo-1568901346375-23c9450c58cd"],
+["American Double Beef Burger","fast","Double beef, double flavour — stacked patties & cheddar.","photo-1553979459-d2229ba7433b"],
+["Beef Burj Khalifa Burger","fast","Towering beef burger, OD2D's hotshot favourite.","photo-1571091718767-18b5b1457add"],
+["Krunch Burger","fast","Abbottabad's crunchiest bite — crispy chicken & sauce.","photo-1606755962773-d324e0a13086"],
+["Kabab Melt Cheese Roll","fast","Grilled wrap, melted cheese, red & green sauces.","photo-1528735602780-2552fd46c7af"],
+["Grilled Chicken Sandwich","fast","Toasted sandwich, grilled chicken & fresh filling.","photo-1528735602780-2552fd46c7af"],
+["Alfredo Pasta","pasta","Creamy white sauce pasta, luscious & cheesy.","photo-1473093295043-cdd812d0e601"],
+["Mushroom Steak Alfredo Pasta","pasta","Steak strips over creamy mushroom Alfredo.","photo-1621996346565-e3dbc646d9a9"],
+["Sizzling Steak","pasta","Steak in creamy sauce with fries — timeless elegance.","photo-1600891964092-4316c288032e"],
+["Chicken Parmesana","pasta","Crispy chicken, cheese & rich sauce.","photo-1563379091339-03b21ab4a4f8"],
+["OD2D Style Biryani","desi","Masala rice layered the OD2D way.","photo-1512058564366-18510be2db19"],
+["Chicken Karahi & Naan","desi","Sizzling karahi with tandoori roti & roghni naan.","photo-1504674900247-0877df9cc836"],
+["Seekh Kabab Karahi","desi","Tradition meets taste — kebabs in rich karahi sauce.","photo-1544025162-d76694265947"],
+["Malai Boti Handi","desi","Creamy handi, fresh ingredients, great taste.","photo-1565557623262-b51c2513a641"],
+["Mexican Rice","desi","Zesty Mexican rice — taste meets value.","photo-1512058564366-18510be2db19"],
+["Momos","chinese","Steamed momos with spicy chutney.","photo-1496116218417-1a781b1c416c"],
+["Chow Mein","chinese","Wok-tossed noodles, street-style flavour.","photo-1585032226651-759b368d7246"],
+["Chilli Chicken","chinese","Spicy chilli chicken, Chinese corner favourite.","photo-1565557623262-b51c2513a641"],
+["Chicken Manchurian & Rice","chinese","Glossy manchurian with fried rice.","photo-1603133872878-684f208fb84b"],
+["Kung Pao Chicken","chinese","Chinese & Thai corner favourite.","photo-1555396273-367ea4eb4db5"],
+["Kashmiri Chai","drinks","Pink Kashmiri chai with nuts — winter special.","photo-1571934811356-5cc061b6821f"],
+["Fresh Mint Margarita","drinks","Cool, fresh & fizzy.","photo-1556679343-c7306c1976bc"],
+["Cold Coffee","drinks","Creamy chilled coffee.","photo-1461023058943-07fcbe16d735"]
+];
+const PLATTERS=[
+["Sultan Platter","PKR 4,999","Most Loved","Half chicken karahi, seekh kababs, chicken tikka/chargha, malai boti, masala pulao, roghni naan, chutney, raita, salad & 1.5L drink.","photo-1544025162-d76694265947"],
+["Shahi Platter","PKR 5,999","Family Feast","Kabuli pulao, full chargha, chicken strips, malai boti, seekh kababs, seekh kabab masala karahi, roghni naan, raita, Arabic chutney, salad & 1.5L drink.","photo-1555396273-367ea4eb4db5"],
+["Lavish Platter","PKR 7,999","Grand Feast","Large kabuli pulao, chicken karahi, full chargha, kebabs & tikka, wings/strips, naan/roti, salsa, garlic yogurt sauce, salad & 1.5L drink.","photo-1565299624946-b28f40a0ae38"]
+];
+const GAL=[["Nashville Burger","photo-1568901346375-23c9450c58cd"],["Alfredo Pasta","photo-1473093295043-cdd812d0e601"],["Biryani & Platters","photo-1512058564366-18510be2db19"],["Sizzling Steak","photo-1600891964092-4316c288032e"],["Momos","photo-1496116218417-1a781b1c416c"],["Chow Mein","photo-1585032226651-759b368d7246"],["Karahi Night","photo-1504674900247-0877df9cc836"],["Café Vibes","photo-1554118811-1e0d58224f24"]];
+let cart={};
+function card(m){return `<article class="card reveal in"><div class="ph"><img src="https://images.unsplash.com/${m[3]}?w=900&q=80" alt="${m[0]}" loading="lazy"></div><div class="card-in"><span class="tag">${m[1]}</span><h3>${m[0]}</h3><p>${m[2]}</p><button class="add" onclick="addItem('${m[0].replace(/'/g,"")}')">Add to Order</button></div></article>`}
+document.getElementById('favGrid').innerHTML=MENU.slice(0,4).map(card).join('');
+let curF='all';
+function renderMenu(){const q=(document.getElementById('search').value||'').toLowerCase();
+const list=MENU.filter(m=>(curF==='all'||m[1]===curF)&&(m[0]+m[2]).toLowerCase().includes(q));
+document.getElementById('menuGrid').innerHTML=list.map(card).join('');
+document.getElementById('noResult').style.display=list.length?'none':'block';}
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');curF=b.dataset.f;renderMenu();});
+document.getElementById('search').addEventListener('input',renderMenu);renderMenu();
+document.getElementById('platterGrid').innerHTML=PLATTERS.map(p=>`<article class="card reveal in"><div class="ph"><img src="https://images.unsplash.com/${p[4]}?w=1000&q=80" alt="${p[0]}"></div><div class="card-in"><span class="tag">${p[2]}</span><h3>${p[0]}</h3><p>${p[3]}</p><p class="price">${p[1]}</p><button class="add" onclick="addItem('${p[0]} (${p[1]})')">Add to Order</button></div></article>`).join('');
+document.getElementById('galGrid').innerHTML=GAL.map(g=>`<figure onclick="zoomImg('${g[1]}')"><img src="https://images.unsplash.com/${g[1]}?w=900&q=80" alt="${g[0]}" loading="lazy"><figcaption>${g[0]}</figcaption></figure>`).join('');
+function zoomImg(id){document.getElementById('lightImg').src=`https://images.unsplash.com/${id}?w=1600&q=85`;document.getElementById('light').classList.add('on');}
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));document.getElementById('page-'+p).classList.add('on');
+document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));window.scrollTo({top:0,behavior:'smooth'});observeReveals();
+if(window.instgrm&&p==='gallery')instgrm.Embeds.process();}
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),2400);}
+function addItem(name){cart[name]=(cart[name]||0)+1;updateBar();toast('✓ '+name+' added to order');}
+function updateBar(){const n=Object.values(cart).reduce((a,b)=>a+b,0);const bar=document.getElementById('cartBar');
+bar.style.display=n?'block':'none';bar.textContent=`🛒 ${n} item(s) — View Order`;}
+function openCart(){const box=document.getElementById('cartItems');const keys=Object.keys(cart);
+box.innerHTML=keys.length?keys.map(k=>`<div class="citem"><span><b>${k}</b></span><span class="qty"><button onclick="chg('${k.replace(/'/g,"")}',-1)">−</button> ${cart[k]} <button onclick="chg('${k.replace(/'/g,"")}',1)">+</button></span></div>`).join(''):'<p style="color:#e8d5b5">Your order is empty — add something tasty from the menu.</p>';
+document.getElementById('drawer').classList.add('on');}
+function closeCart(){document.getElementById('drawer').classList.remove('on');}
+function chg(k,d){cart[k]+=d;if(cart[k]<=0)delete cart[k];updateBar();openCart();}
+function sendOrder(){const keys=Object.keys(cart);if(!keys.length){toast('Pehle menu se item add karein');return;}
+const msg='Assalamualaikum OD2D Café! I want to order:\n'+keys.map(k=>`• ${k} x ${cart[k]}`).join('\n');
+window.open('https://wa.me/923079132172?text='+encodeURIComponent(msg),'_blank');}
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+const msg=`Assalamualaikum OD2D Café!\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nType: ${f.get('type')}\nGuests: ${f.get('guests')}\nDate: ${f.get('date')||'-'} Time: ${f.get('time')||'-'}\nMessage: ${f.get('msg')||'-'}`;
+window.open('https://wa.me/923079132172?text='+encodeURIComponent(msg),'_blank');toast('WhatsApp khul raha hai — Send dabayein');});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+function observeReveals(){document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));}observeReveals();
+document.querySelectorAll('[data-n]').forEach(el=>{let n=+el.dataset.n,c=0;let t=setInterval(()=>{c+=Math.ceil(n/45);if(c>=n){c=n;clearInterval(t)}el.textContent=c.toLocaleString()+'+'},38);});
+</script></body></html>
